@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.local
+tmp
+backups
+*.log
+release
+# dựng lại bằng npm run helper
+native/app-audio.exe
+# khóa ký bản cập nhật không bao giờ được nằm ở đây
+*.pem

@@ -1,0 +1,6 @@
+- Mark 5 tự cập nhật: có bản mới thì tải ngầm, bạn chỉ cần bấm Cập nhật ngay hoặc tắt app là xong.
+- Giữ phím ~ dưới Esc để hiện nhanh Mark 5 ở 1/4 bên trái màn hình, thả ra là ẩn.
+- Ctrl + Alt + B để bắt đầu dịch hoặc dừng, kể cả khi Mark 5 đang ẩn.
+- Chấm Mark 5 ở góc màn hình: xám là chưa dịch, sáng xanh là đang dịch.
+- Xem app đang phát: chọn nơi khách đang nói bằng hình và thanh tiếng.
+- Báo khi bạn chọn nhầm trình duyệt.
